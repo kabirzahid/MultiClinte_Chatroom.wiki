@@ -1,0 +1,1 @@
+this char room has some problems so we should solve this problems 
